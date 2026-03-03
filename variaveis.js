@@ -8,7 +8,13 @@ total=(a + b + c);
 totald=(a + b + c)/x;
 console.log("o valor do total é", total );
 console.log("o valor de totald é", totald);
+
 console.log(outraconta ());
+console.log(carros ());
+console.log(media ());
+console.log(frutas ());
+
+
 // inicio da function
 function outraconta(){
 // console.log
@@ -38,4 +44,38 @@ let nfinal=0;
     nfinal= (n1 + n2 +n3)/3;
     nfinal.toFixed
     console.log("a media final do aluno é", nfinal);
+}
+
+
+function carros(){
+let  carro1 = "Omega"; let km1 = 100; let R = 6;
+let carro2= "Fusion"; let km2 = 299;
+let totalcarro1= km1*R;
+let totalcarro2= km2*R;
+
+console.log('O carro', carro1, "Gastou", totalcarro1);
+console.log('O carro', carro2,"Gastou", totalcarro2);
+}
+
+function frutas(){
+  let frutas=["maçã","banana","laranja"];
+console.log(frutas.length);
+console.log(frutas);
+frutas.push('manga');
+console.log(frutas.length);
+console.log(frutas);
+frutas.pop();
+frutas.pop();
+console.log(frutas);
+frutas.pop();
+frutas.pop();
+console.log(frutas);
+frutas.push('uva');
+frutas.push('amora');
+frutas.push('mexerica','abacate','abacaxi');
+console.log(frutas);
+console.log('a fruta na posição 1 é',frutas[1]);
+console.log(frutas.length);
+console.log('o total de registros é de ',frutas.length +1, 'frutas.');
+
 }
